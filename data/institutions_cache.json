@@ -1,0 +1,1382 @@
+{
+  "National Chemical Laboratory": {
+    "lat": 18.519569396972656,
+    "lon": 73.8553466796875,
+    "countryCode": "IN",
+    "openAlexId": "I3125981224"
+  },
+  "Robert Bosch (Germany)": {
+    "lat": 48.782318115234375,
+    "lon": 9.177020072937012,
+    "countryCode": "DE",
+    "openAlexId": "I889804353"
+  },
+  "Oak Ridge National Laboratory": {
+    "lat": 36.01036071777344,
+    "lon": -84.26963806152344,
+    "countryCode": "US",
+    "openAlexId": "I1289243028"
+  },
+  "University of Cambridge": {
+    "lat": 52.2,
+    "lon": 0.11667,
+    "countryCode": "GB",
+    "openAlexId": "I241749"
+  },
+  "Institute of Catalysis and Petrochemistry": {
+    "lat": 54.79766082763672,
+    "lon": 56.03841781616211,
+    "countryCode": "RU",
+    "openAlexId": "I4210092861"
+  },
+  "Laboratoire d'innovation moléculaire et applications": {
+    "lat": 48.58392,
+    "lon": 7.74553,
+    "countryCode": "FR",
+    "openAlexId": "I4387154897"
+  },
+  "Bruker (Germany)": {
+    "lat": 48.941707611083984,
+    "lon": 8.36905288696289,
+    "countryCode": "DE",
+    "openAlexId": "I4210138933"
+  },
+  "Institut National Polytechnique de Toulouse": {
+    "lat": 43.60426,
+    "lon": 1.44367,
+    "countryCode": "FR",
+    "openAlexId": "I205747304"
+  },
+  "University of California, Berkeley": {
+    "lat": 37.87159,
+    "lon": -122.27275,
+    "countryCode": "US",
+    "openAlexId": "I95457486"
+  },
+  "Rhodes University": {
+    "lat": -33.30421829223633,
+    "lon": 26.532760620117188,
+    "countryCode": "ZA",
+    "openAlexId": "I203238179"
+  },
+  "Polymer Competence Center Leoben (Austria)": {
+    "lat": 47.37649917602539,
+    "lon": 15.091440200805664,
+    "countryCode": "AT",
+    "openAlexId": "I4210131237"
+  },
+  "University of Hong Kong": {
+    "lat": 22.26861,
+    "lon": 114.12924,
+    "countryCode": "HK",
+    "openAlexId": "I889458895"
+  },
+  "City University of Hong Kong": {
+    "lat": 22.2783203125,
+    "lon": 114.17469024658203,
+    "countryCode": "HK",
+    "openAlexId": "I168719708"
+  },
+  "Davenport University": {
+    "lat": 42.84980010986328,
+    "lon": -85.53070068359375,
+    "countryCode": "US",
+    "openAlexId": "I38766271"
+  },
+  "Heidelberg University": {
+    "lat": 49.40768,
+    "lon": 8.69079,
+    "countryCode": "DE",
+    "openAlexId": "I223822909"
+  },
+  "University of Pennsylvania": {
+    "lat": 39.95238,
+    "lon": -75.16362,
+    "countryCode": "US",
+    "openAlexId": "I79576946"
+  },
+  "Max Planck Institute of Molecular Physiology": {
+    "lat": 51.48965835571289,
+    "lon": 7.409511089324951,
+    "countryCode": "DE",
+    "openAlexId": "I4210130622"
+  },
+  "Universidad de Sevilla": {
+    "lat": 37.38283,
+    "lon": -5.97317,
+    "countryCode": "ES",
+    "openAlexId": "I79238269"
+  },
+  "Institute for Molecular Science": {
+    "lat": 34.95000076293945,
+    "lon": 137.1666717529297,
+    "countryCode": "JP",
+    "openAlexId": "I4210143791"
+  },
+  "Tokyo University of Agriculture and Technology": {
+    "lat": 35.68949890136719,
+    "lon": 139.69171142578125,
+    "countryCode": "JP",
+    "openAlexId": "I92614990"
+  },
+  "Harvard University": {
+    "lat": 42.3751,
+    "lon": -71.10561,
+    "countryCode": "US",
+    "openAlexId": "I136199984"
+  },
+  "Leibniz Institute of Surface Engineering": {
+    "lat": 51.35175704956055,
+    "lon": 12.431769371032715,
+    "countryCode": "DE",
+    "openAlexId": "I4210156779"
+  },
+  "Institut de Ciència de Materials de Barcelona": {
+    "lat": 41.49109,
+    "lon": 2.14079,
+    "countryCode": "ES",
+    "openAlexId": "I4210134458"
+  },
+  "University of Florence": {
+    "lat": 43.77925,
+    "lon": 11.24626,
+    "countryCode": "IT",
+    "openAlexId": "I45084792"
+  },
+  "Institut de Physique et Chimie des Matériaux de Strasbourg": {
+    "lat": 48.58392,
+    "lon": 7.74553,
+    "countryCode": "FR",
+    "openAlexId": "I4210123402"
+  },
+  "Shanghai Institute of Organic Chemistry": {
+    "lat": 31.222219467163086,
+    "lon": 121.45806121826172,
+    "countryCode": "CN",
+    "openAlexId": "I4210112946"
+  },
+  "Institute of Physics": {
+    "lat": 39.907501220703125,
+    "lon": 116.39723205566406,
+    "countryCode": "CN",
+    "openAlexId": "I4210159876"
+  },
+  "Institute of Organic Chemistry": {
+    "lat": 47.498348236083984,
+    "lon": 19.040449142456055,
+    "countryCode": "HU",
+    "openAlexId": "I4210137229"
+  },
+  "Wuhan University": {
+    "lat": 30.583330154418945,
+    "lon": 114.26667022705078,
+    "countryCode": "CN",
+    "openAlexId": "I37461747"
+  },
+  "Queen's University": {
+    "lat": 44.22976,
+    "lon": -76.48098,
+    "countryCode": "CA",
+    "openAlexId": "I204722609"
+  },
+  "École Polytechnique Fédérale de Lausanne": {
+    "lat": 46.516,
+    "lon": 6.63282,
+    "countryCode": "CH",
+    "openAlexId": "I5124864"
+  },
+  "University of the West": {
+    "lat": 34.04654312133789,
+    "lon": -118.08284759521484,
+    "countryCode": "US",
+    "openAlexId": "I181134585"
+  },
+  "University of Vienna": {
+    "lat": 48.20849,
+    "lon": 16.37208,
+    "countryCode": "AT",
+    "openAlexId": "I129774422"
+  },
+  "Soochow University": {
+    "lat": 31.30408,
+    "lon": 120.59538,
+    "countryCode": "CN",
+    "openAlexId": "I3923682"
+  },
+  "Institute of Molecular Biology": {
+    "lat": 49.98921203613281,
+    "lon": 8.232605934143066,
+    "countryCode": "DE",
+    "openAlexId": "I4210165538"
+  },
+  "University of Freiburg": {
+    "lat": 47.99589920043945,
+    "lon": 7.852220058441162,
+    "countryCode": "DE",
+    "openAlexId": "I161046081"
+  },
+  "Institute for Advanced Study": {
+    "lat": 40.34872055053711,
+    "lon": -74.65904998779297,
+    "countryCode": "US",
+    "openAlexId": "I40036882"
+  },
+  "University of Ioannina": {
+    "lat": 39.664859771728516,
+    "lon": 20.851890563964844,
+    "countryCode": "GR",
+    "openAlexId": "I194019607"
+  },
+  "Klinikum Frankfurt Höchst": {
+    "lat": 50.108524322509766,
+    "lon": 8.544594764709473,
+    "countryCode": "DE",
+    "openAlexId": "I4210116983"
+  },
+  "AREA Science Park": {
+    "lat": 45.64953,
+    "lon": 13.77678,
+    "countryCode": "IT",
+    "openAlexId": "I2801626668"
+  },
+  "Fritz Haber Institute of the Max Planck Society": {
+    "lat": 52.44876480102539,
+    "lon": 13.283713340759277,
+    "countryCode": "DE",
+    "openAlexId": "I2800875726"
+  },
+  "Cornell University": {
+    "lat": 42.44063,
+    "lon": -76.49661,
+    "countryCode": "US",
+    "openAlexId": "I205783295"
+  },
+  "National Laboratory for Superconductivity": {
+    "lat": 39.95356750488281,
+    "lon": 116.32366943359375,
+    "countryCode": "CN",
+    "openAlexId": "I4210164793"
+  },
+  "University of California San Diego": {
+    "lat": 32.71571,
+    "lon": -117.16472,
+    "countryCode": "US",
+    "openAlexId": "I36258959"
+  },
+  "McGill University": {
+    "lat": 45.50884,
+    "lon": -73.58781,
+    "countryCode": "CA",
+    "openAlexId": "I5023651"
+  },
+  "Philipps University of Marburg": {
+    "lat": 50.80904006958008,
+    "lon": 8.770689964294434,
+    "countryCode": "DE",
+    "openAlexId": "I161103922"
+  },
+  "Princeton University": {
+    "lat": 40.34872,
+    "lon": -74.65905,
+    "countryCode": "US",
+    "openAlexId": "I20089843"
+  },
+  "Peking University": {
+    "lat": 39.9075,
+    "lon": 116.39723,
+    "countryCode": "CN",
+    "openAlexId": "I20231570"
+  },
+  "Paderborn University": {
+    "lat": 51.719051361083984,
+    "lon": 8.754389762878418,
+    "countryCode": "DE",
+    "openAlexId": "I206945453"
+  },
+  "TU Dortmund University": {
+    "lat": 51.51493835449219,
+    "lon": 7.466000080108643,
+    "countryCode": "DE",
+    "openAlexId": "I200332995"
+  },
+  "Laboratoire de Chimie de Coordination": {
+    "lat": 43.60426,
+    "lon": 1.44367,
+    "countryCode": "FR",
+    "openAlexId": "I4210119060"
+  },
+  "University of Trieste": {
+    "lat": 45.64953,
+    "lon": 13.77678,
+    "countryCode": "IT",
+    "openAlexId": "I142444530"
+  },
+  "Mylan (South Africa)": {
+    "lat": -26.08909034729004,
+    "lon": 28.165340423583984,
+    "countryCode": "ZA",
+    "openAlexId": "I4210105552"
+  },
+  "University of Bonn": {
+    "lat": 50.73438,
+    "lon": 7.09549,
+    "countryCode": "DE",
+    "openAlexId": "I135140700"
+  },
+  "University of Rome Tor Vergata": {
+    "lat": 41.89193,
+    "lon": 12.51133,
+    "countryCode": "IT",
+    "openAlexId": "I116067653"
+  },
+  "Friedrich Schiller University Jena": {
+    "lat": 50.92878,
+    "lon": 11.5899,
+    "countryCode": "DE",
+    "openAlexId": "I76198965"
+  },
+  "Polish Academy of Sciences": {
+    "lat": 52.22977,
+    "lon": 21.01178,
+    "countryCode": "PL",
+    "openAlexId": "I99542240"
+  },
+  "Instituto Nacional de las Mujeres": {
+    "lat": 19.32450294494629,
+    "lon": -99.21675109863281,
+    "countryCode": "MX",
+    "openAlexId": "I4210152850"
+  },
+  "Toronto Public Health": {
+    "lat": 43.656532287597656,
+    "lon": -79.37937927246094,
+    "countryCode": "CA",
+    "openAlexId": "I184430034"
+  },
+  "Chinese Academy of Sciences": {
+    "lat": 39.9075,
+    "lon": 116.39723,
+    "countryCode": "CN",
+    "openAlexId": "I19820366"
+  },
+  "Commissariat à l'Énergie Atomique et aux Énergies Alternatives": {
+    "lat": 48.85341,
+    "lon": 2.3488,
+    "countryCode": "FR",
+    "openAlexId": "I2738703131"
+  },
+  "University of Georgia": {
+    "lat": 33.9609489440918,
+    "lon": -83.37793731689453,
+    "countryCode": "US",
+    "openAlexId": "I165733156"
+  },
+  "European Institute for Biomedical Imaging Research": {
+    "lat": 48.20908737182617,
+    "lon": 16.37041473388672,
+    "countryCode": "AT",
+    "openAlexId": "I4210129551"
+  },
+  "University of Wisconsin–Madison": {
+    "lat": 43.07305,
+    "lon": -89.40123,
+    "countryCode": "US",
+    "openAlexId": "I135310074"
+  },
+  "University of Basel": {
+    "lat": 47.55839157104492,
+    "lon": 7.573269844055176,
+    "countryCode": "CH",
+    "openAlexId": "I1850255"
+  },
+  "Forschungszentrum Jülich": {
+    "lat": 50.92149,
+    "lon": 6.36267,
+    "countryCode": "DE",
+    "openAlexId": "I171892758"
+  },
+  "Centre National de la Recherche Scientifique": {
+    "lat": 48.85341,
+    "lon": 2.3488,
+    "countryCode": "FR",
+    "openAlexId": "I1294671590"
+  },
+  "Institute for Basic Science": {
+    "lat": 36.34912872314453,
+    "lon": 127.38493347167969,
+    "countryCode": "KR",
+    "openAlexId": "I4210104335"
+  },
+  "New York University": {
+    "lat": 40.714271545410156,
+    "lon": -74.00596618652344,
+    "countryCode": "US",
+    "openAlexId": "I57206974"
+  },
+  "University of Regensburg": {
+    "lat": 49.01512908935547,
+    "lon": 12.10161018371582,
+    "countryCode": "DE",
+    "openAlexId": "I60668342"
+  },
+  "Zero to Three": {
+    "lat": 38.89511,
+    "lon": -77.03637,
+    "countryCode": "US",
+    "openAlexId": "I4210119046"
+  },
+  "QuantumWise (Denmark)": {
+    "lat": 55.715354919433594,
+    "lon": 12.549943923950195,
+    "countryCode": "DK",
+    "openAlexId": "I4210130185"
+  },
+  "Johannes Gutenberg University Mainz": {
+    "lat": 49.98419,
+    "lon": 8.2791,
+    "countryCode": "DE",
+    "openAlexId": "I197323543"
+  },
+  "Texas A&M University": {
+    "lat": 30.62798,
+    "lon": -96.33441,
+    "countryCode": "US",
+    "openAlexId": "I91045830"
+  },
+  "Christian-Albrechts-Universität zu Kiel": {
+    "lat": 54.32133,
+    "lon": 10.13489,
+    "countryCode": "DE",
+    "openAlexId": "I32021983"
+  },
+  "Ludwig-Maximilians-Universität München": {
+    "lat": 48.13743,
+    "lon": 11.57549,
+    "countryCode": "DE",
+    "openAlexId": "I8204097"
+  },
+  "Anton Paar (Austria)": {
+    "lat": 47.0313720703125,
+    "lon": 15.404183387756348,
+    "countryCode": "AT",
+    "openAlexId": "I4210157296"
+  },
+  "Max-Planck-Institut für Kohlenforschung": {
+    "lat": 51.43217849731445,
+    "lon": 6.879670143127441,
+    "countryCode": "DE",
+    "openAlexId": "I4210090782"
+  },
+  "University of Kansas": {
+    "lat": 38.97167,
+    "lon": -95.23525,
+    "countryCode": "US",
+    "openAlexId": "I146416000"
+  },
+  "Purdue Pharma (Canada)": {
+    "lat": 43.809837341308594,
+    "lon": -79.11893463134766,
+    "countryCode": "CA",
+    "openAlexId": "I19391748"
+  },
+  "Purdue University West Lafayette": {
+    "lat": 40.42587,
+    "lon": -86.90807,
+    "countryCode": "US",
+    "openAlexId": "I219193219"
+  },
+  "University of Sheffield": {
+    "lat": 53.38297,
+    "lon": -1.4659,
+    "countryCode": "GB",
+    "openAlexId": "I91136226"
+  },
+  "University of Toronto": {
+    "lat": 43.70643,
+    "lon": -79.39864,
+    "countryCode": "CA",
+    "openAlexId": "I185261750"
+  },
+  "Songshan Lake Materials Laboratory": {
+    "lat": 22.887680053710938,
+    "lon": 113.84430694580078,
+    "countryCode": "CN",
+    "openAlexId": "I4210114608"
+  },
+  "Universidad Complutense de Madrid": {
+    "lat": 40.4165,
+    "lon": -3.70256,
+    "countryCode": "ES",
+    "openAlexId": "I121748325"
+  },
+  "Xi'an Jiaotong University": {
+    "lat": 34.25833,
+    "lon": 108.92861,
+    "countryCode": "CN",
+    "openAlexId": "I87445476"
+  },
+  "Eindhoven University of Technology": {
+    "lat": 51.44083,
+    "lon": 5.47778,
+    "countryCode": "NL",
+    "openAlexId": "I83019370"
+  },
+  "Weatherford College": {
+    "lat": 32.74093246459961,
+    "lon": -97.79269409179688,
+    "countryCode": "US",
+    "openAlexId": "I285663978"
+  },
+  "Technische Universität Dresden": {
+    "lat": 51.05089,
+    "lon": 13.73832,
+    "countryCode": "DE",
+    "openAlexId": "I78650965"
+  },
+  "University of Göttingen": {
+    "lat": 51.53443,
+    "lon": 9.93228,
+    "countryCode": "DE",
+    "openAlexId": "I74656192"
+  },
+  "Czech Academy of Sciences, Institute of Organic Chemistry and Biochemistry": {
+    "lat": 50.08804,
+    "lon": 14.42076,
+    "countryCode": "CZ",
+    "openAlexId": "I4210145889"
+  },
+  "University of Strathclyde": {
+    "lat": 55.86515,
+    "lon": -4.25763,
+    "countryCode": "GB",
+    "openAlexId": "I181647926"
+  },
+  "UNSW Sydney": {
+    "lat": -33.86785,
+    "lon": 151.20732,
+    "countryCode": "AU",
+    "openAlexId": "I31746571"
+  },
+  "University of Science and Technology of China": {
+    "lat": 31.86389,
+    "lon": 117.28083,
+    "countryCode": "CN",
+    "openAlexId": "I126520041"
+  },
+  "Korea Advanced Institute of Science and Technology": {
+    "lat": 36.34912872314453,
+    "lon": 127.38493347167969,
+    "countryCode": "KR",
+    "openAlexId": "I157485424"
+  },
+  "Weill Cornell Medicine": {
+    "lat": 40.71427,
+    "lon": -74.00597,
+    "countryCode": "US",
+    "openAlexId": "I4387153466"
+  },
+  "Ruhr University Bochum": {
+    "lat": 51.48165,
+    "lon": 7.21648,
+    "countryCode": "DE",
+    "openAlexId": "I904495901"
+  },
+  "University of Missouri": {
+    "lat": 38.95171,
+    "lon": -92.33407,
+    "countryCode": "US",
+    "openAlexId": "I76835614"
+  },
+  "IT University of Copenhagen": {
+    "lat": 55.675941467285156,
+    "lon": 12.565529823303223,
+    "countryCode": "DK",
+    "openAlexId": "I83467386"
+  },
+  "Indiana University Bloomington": {
+    "lat": 39.16533,
+    "lon": -86.52639,
+    "countryCode": "US",
+    "openAlexId": "I4210119109"
+  },
+  "University Hospital Münster": {
+    "lat": 51.96236038208008,
+    "lon": 7.6257100105285645,
+    "countryCode": "DE",
+    "openAlexId": "I4210103666"
+  },
+  "Dyson (United Kingdom)": {
+    "lat": 51.596065521240234,
+    "lon": -2.1037890911102295,
+    "countryCode": "GB",
+    "openAlexId": "I4210089887"
+  },
+  "Vector Institute": {
+    "lat": 43.70643,
+    "lon": -79.39864,
+    "countryCode": "CA",
+    "openAlexId": "I4210127509"
+  },
+  "Universidade Federal do Paraná": {
+    "lat": -25.427780151367188,
+    "lon": -49.2730598449707,
+    "countryCode": "BR",
+    "openAlexId": "I52418104"
+  },
+  "Bielefeld University": {
+    "lat": 52.03333,
+    "lon": 8.53333,
+    "countryCode": "DE",
+    "openAlexId": "I20121455"
+  },
+  "Institute of Molecular Science and Technologies": {
+    "lat": 45.47404861450195,
+    "lon": 9.231353759765625,
+    "countryCode": "IT",
+    "openAlexId": "I4210125115"
+  },
+  "Heinrich Heine University Düsseldorf": {
+    "lat": 51.22172164916992,
+    "lon": 6.776159763336182,
+    "countryCode": "DE",
+    "openAlexId": "I44260953"
+  },
+  "Technical University of Denmark": {
+    "lat": 55.77043914794922,
+    "lon": 12.503780364990234,
+    "countryCode": "DK",
+    "openAlexId": "I96673099"
+  },
+  "Research Complex at Harwell": {
+    "lat": 51.575096130371094,
+    "lon": -1.3138689994812012,
+    "countryCode": "GB",
+    "openAlexId": "I4210092957"
+  },
+  "Klinik und Poliklinik für Nuklearmedizin": {
+    "lat": 50.923866271972656,
+    "lon": 6.9168782234191895,
+    "countryCode": "DE",
+    "openAlexId": "I4210103170"
+  },
+  "University of Cologne": {
+    "lat": 50.93333,
+    "lon": 6.95,
+    "countryCode": "DE",
+    "openAlexId": "I180923762"
+  },
+  "FZU ‒ Institute of Physics of the Academy of Sciences of the Czech Republic": {
+    "lat": 50.08804,
+    "lon": 14.42076,
+    "countryCode": "CZ",
+    "openAlexId": "I4210122644"
+  },
+  "Università Campus Bio-Medico": {
+    "lat": 41.768333435058594,
+    "lon": 12.470000267028809,
+    "countryCode": "IT",
+    "openAlexId": "I155125353"
+  },
+  "University of Stuttgart": {
+    "lat": 48.782318115234375,
+    "lon": 9.177020072937012,
+    "countryCode": "DE",
+    "openAlexId": "I100066346"
+  },
+  "Imaging Center": {
+    "lat": 41.040592193603516,
+    "lon": -85.24008178710938,
+    "countryCode": "US",
+    "openAlexId": "I4210166946"
+  },
+  "Max Planck Society": {
+    "lat": 48.13743,
+    "lon": 11.57549,
+    "countryCode": "DE",
+    "openAlexId": "I149899117"
+  },
+  "Scripps Research Institute": {
+    "lat": 32.7157096862793,
+    "lon": -117.16471862792969,
+    "countryCode": "US",
+    "openAlexId": "I123431417"
+  },
+  "Freie Universität Berlin": {
+    "lat": 52.52437,
+    "lon": 13.41053,
+    "countryCode": "DE",
+    "openAlexId": "I75951250"
+  },
+  "Highland Community College - Illinois": {
+    "lat": 42.28184127807617,
+    "lon": -89.66837310791016,
+    "countryCode": "US",
+    "openAlexId": "I4210127373"
+  },
+  "CEA Paris-Saclay": {
+    "lat": 48.68333,
+    "lon": 2.13333,
+    "countryCode": "FR",
+    "openAlexId": "I4210128565"
+  },
+  "Columbia University": {
+    "lat": 40.71427,
+    "lon": -74.00597,
+    "countryCode": "US",
+    "openAlexId": "I78577930"
+  },
+  "Universität Innsbruck": {
+    "lat": 47.26266,
+    "lon": 11.39454,
+    "countryCode": "AT",
+    "openAlexId": "I190249584"
+  },
+  "ShanghaiTech University": {
+    "lat": 31.222219467163086,
+    "lon": 121.45806121826172,
+    "countryCode": "CN",
+    "openAlexId": "I30809798"
+  },
+  "Lebanese French University": {
+    "lat": 36.17122268676758,
+    "lon": 43.95427703857422,
+    "countryCode": "IQ",
+    "openAlexId": "I4210125537"
+  },
+  "Institut für Soziale Arbeit": {
+    "lat": 51.9750862121582,
+    "lon": 7.617358207702637,
+    "countryCode": "DE",
+    "openAlexId": "I4210150406"
+  },
+  "Nanjing University of Science and Technology": {
+    "lat": 32.061668395996094,
+    "lon": 118.77777862548828,
+    "countryCode": "CN",
+    "openAlexId": "I36399199"
+  },
+  "Pioneer (United States)": {
+    "lat": 33.840152740478516,
+    "lon": -118.2354507446289,
+    "countryCode": "US",
+    "openAlexId": "I139025015"
+  },
+  "The University of Osaka": {
+    "lat": 34.69379,
+    "lon": 135.50107,
+    "countryCode": "JP",
+    "openAlexId": "I98285908"
+  },
+  "Fraunhofer Institute for Solar Energy Systems": {
+    "lat": 47.9959,
+    "lon": 7.85222,
+    "countryCode": "DE",
+    "openAlexId": "I4210117272"
+  },
+  "RWTH Aachen University": {
+    "lat": 50.776641845703125,
+    "lon": 6.0834197998046875,
+    "countryCode": "DE",
+    "openAlexId": "I887968799"
+  },
+  "Molina Center for Energy and the Environment": {
+    "lat": 32.83327865600586,
+    "lon": -117.26985931396484,
+    "countryCode": "US",
+    "openAlexId": "I4210089898"
+  },
+  "Centre d’Élaboration de Matériaux et d’Études Structurales": {
+    "lat": 43.60426,
+    "lon": 1.44367,
+    "countryCode": "FR",
+    "openAlexId": "I4210135147"
+  },
+  "Nagoya University": {
+    "lat": 35.18146896362305,
+    "lon": 136.90640258789062,
+    "countryCode": "JP",
+    "openAlexId": "I60134161"
+  },
+  "Istituto Nanoscienze": {
+    "lat": 43.71410369873047,
+    "lon": 10.40910530090332,
+    "countryCode": "IT",
+    "openAlexId": "I4210087815"
+  },
+  "Pennsylvania State University": {
+    "lat": 40.79339,
+    "lon": -77.86,
+    "countryCode": "US",
+    "openAlexId": "I130769515"
+  },
+  "Max Planck Institute for Polymer Research": {
+    "lat": 49.98419189453125,
+    "lon": 8.27910041809082,
+    "countryCode": "DE",
+    "openAlexId": "I4210095245"
+  },
+  "Central Maine Community College": {
+    "lat": 44.135555267333984,
+    "lon": -70.23523712158203,
+    "countryCode": "US",
+    "openAlexId": "I878931444"
+  },
+  "Laboratoire de Physique et Chimie des Nano-Objets": {
+    "lat": 43.60426,
+    "lon": 1.44367,
+    "countryCode": "FR",
+    "openAlexId": "I4210156113"
+  },
+  "University of Kaiserslautern": {
+    "lat": 49.44300079345703,
+    "lon": 7.771609783172607,
+    "countryCode": "DE",
+    "openAlexId": "I153267046"
+  },
+  "University of California, Los Angeles": {
+    "lat": 34.05223,
+    "lon": -118.24368,
+    "countryCode": "US",
+    "openAlexId": "I161318765"
+  },
+  "Centro de Investigaciones Científicas Isla de la Cartuja": {
+    "lat": 37.38283157348633,
+    "lon": -5.973169803619385,
+    "countryCode": "ES",
+    "openAlexId": "I4210142936"
+  },
+  "Nankai University": {
+    "lat": 39.14221954345703,
+    "lon": 117.17666625976562,
+    "countryCode": "CN",
+    "openAlexId": "I205237279"
+  },
+  "Colorado State University": {
+    "lat": 40.58526,
+    "lon": -105.08442,
+    "countryCode": "US",
+    "openAlexId": "I92446798"
+  },
+  "BASF (Germany)": {
+    "lat": 49.49515914916992,
+    "lon": 8.432817459106445,
+    "countryCode": "DE",
+    "openAlexId": "I4210107087"
+  },
+  "Indian Institute of Science Education and Research Kolkata": {
+    "lat": 22.56262969970703,
+    "lon": 88.363037109375,
+    "countryCode": "IN",
+    "openAlexId": "I127439422"
+  },
+  "Oberlin College": {
+    "lat": 41.293941497802734,
+    "lon": -82.21737670898438,
+    "countryCode": "US",
+    "openAlexId": "I70571728"
+  },
+  "University of Ljubljana": {
+    "lat": 46.05107879638672,
+    "lon": 14.50512981414795,
+    "countryCode": "SI",
+    "openAlexId": "I153976015"
+  },
+  "Leibniz-Forschungsinstitut für Molekulare Pharmakologie": {
+    "lat": 52.52436828613281,
+    "lon": 13.410530090332031,
+    "countryCode": "DE",
+    "openAlexId": "I4210099563"
+  },
+  "Institut de Chimie de Strasbourg": {
+    "lat": 48.58392,
+    "lon": 7.74553,
+    "countryCode": "FR",
+    "openAlexId": "I4210096046"
+  },
+  "University of Glasgow": {
+    "lat": 55.86515,
+    "lon": -4.25763,
+    "countryCode": "GB",
+    "openAlexId": "I7882870"
+  },
+  "Nanjing University": {
+    "lat": 32.061668395996094,
+    "lon": 118.77777862548828,
+    "countryCode": "CN",
+    "openAlexId": "I881766915"
+  },
+  "Université de Rennes": {
+    "lat": 48.11109,
+    "lon": -1.67431,
+    "countryCode": "FR",
+    "openAlexId": "I56067802"
+  },
+  "University of Milano-Bicocca": {
+    "lat": 45.464271545410156,
+    "lon": 9.189510345458984,
+    "countryCode": "IT",
+    "openAlexId": "I66752286"
+  },
+  "Laboratoire de Chimie Moléculaire": {
+    "lat": 48.583919525146484,
+    "lon": 7.745530128479004,
+    "countryCode": "FR",
+    "openAlexId": "I4210104640"
+  },
+  "Université Toulouse III - Paul Sabatier": {
+    "lat": 43.60426,
+    "lon": 1.44367,
+    "countryCode": "FR",
+    "openAlexId": "I134560555"
+  },
+  "University of Zurich": {
+    "lat": 47.36667,
+    "lon": 8.55,
+    "countryCode": "CH",
+    "openAlexId": "I202697423"
+  },
+  "Leibniz Institute for Catalysis": {
+    "lat": 54.08869934082031,
+    "lon": 12.14048957824707,
+    "countryCode": "DE",
+    "openAlexId": "I4210114429"
+  },
+  "Shanghai Jiao Tong University": {
+    "lat": 31.222219467163086,
+    "lon": 121.45806121826172,
+    "countryCode": "CN",
+    "openAlexId": "I183067930"
+  },
+  "Guangzhou Medical University": {
+    "lat": 23.13623809814453,
+    "lon": 113.25353240966797,
+    "countryCode": "CN",
+    "openAlexId": "I92039509"
+  },
+  "MRC Laboratory of Molecular Biology": {
+    "lat": 52.2,
+    "lon": 0.11667,
+    "countryCode": "GB",
+    "openAlexId": "I170203145"
+  },
+  "Lund University": {
+    "lat": 55.705841064453125,
+    "lon": 13.193209648132324,
+    "countryCode": "SE",
+    "openAlexId": "I187531555"
+  },
+  "Université de Strasbourg": {
+    "lat": 48.58392,
+    "lon": 7.74553,
+    "countryCode": "FR",
+    "openAlexId": "I68947357"
+  },
+  "The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology": {
+    "lat": 26.934219360351562,
+    "lon": -80.09420776367188,
+    "countryCode": null,
+    "openAlexId": "I4387156289"
+  },
+  "Kyoto University": {
+    "lat": 35.02107,
+    "lon": 135.75385,
+    "countryCode": "JP",
+    "openAlexId": "I22299242"
+  },
+  "Tianjin University": {
+    "lat": 39.14221954345703,
+    "lon": 117.17666625976562,
+    "countryCode": "CN",
+    "openAlexId": "I162868743"
+  },
+  "Ben-Gurion University of the Negev": {
+    "lat": 31.25181,
+    "lon": 34.7913,
+    "countryCode": "IL",
+    "openAlexId": "I124227911"
+  },
+  "Sun Yat-sen University": {
+    "lat": 23.11667,
+    "lon": 113.25,
+    "countryCode": "CN",
+    "openAlexId": "I157773358"
+  },
+  "University of the District of Columbia": {
+    "lat": 38.94367980957031,
+    "lon": -77.06352996826172,
+    "countryCode": "US",
+    "openAlexId": "I174612323"
+  },
+  "Element Six (United States)": {
+    "lat": 30.12318229675293,
+    "lon": -95.43854522705078,
+    "countryCode": "US",
+    "openAlexId": "I4210138845"
+  },
+  "Moffitt Cancer Center": {
+    "lat": 27.94752,
+    "lon": -82.45843,
+    "countryCode": "US",
+    "openAlexId": "I3019308854"
+  },
+  "Hebrew University of Jerusalem": {
+    "lat": 31.76904,
+    "lon": 35.21633,
+    "countryCode": "IL",
+    "openAlexId": "I197251160"
+  },
+  "Leibniz Institute of Photonic Technology": {
+    "lat": 50.92878,
+    "lon": 11.5899,
+    "countryCode": "DE",
+    "openAlexId": "I2801349226"
+  },
+  "Friedrich-Alexander-Universität Erlangen-Nürnberg": {
+    "lat": 49.59099,
+    "lon": 11.00783,
+    "countryCode": "DE",
+    "openAlexId": "I181369854"
+  },
+  "Northwestern University": {
+    "lat": 42.04114,
+    "lon": -87.69006,
+    "countryCode": "US",
+    "openAlexId": "I111979921"
+  },
+  "Goethe University Frankfurt": {
+    "lat": 50.11552,
+    "lon": 8.68417,
+    "countryCode": "DE",
+    "openAlexId": "I114090438"
+  },
+  "FH Münster": {
+    "lat": 51.96236038208008,
+    "lon": 7.6257100105285645,
+    "countryCode": "DE",
+    "openAlexId": "I63274643"
+  },
+  "University of Oxford": {
+    "lat": 51.75222,
+    "lon": -1.25596,
+    "countryCode": "GB",
+    "openAlexId": "I40120149"
+  },
+  "University of Duisburg-Essen": {
+    "lat": 51.45656967163086,
+    "lon": 7.012279987335205,
+    "countryCode": "DE",
+    "openAlexId": "I62318514"
+  },
+  "University of Amsterdam": {
+    "lat": 52.37403,
+    "lon": 4.88969,
+    "countryCode": "NL",
+    "openAlexId": "I887064364"
+  },
+  "Helmholtz-Zentrum Berlin für Materialien und Energie": {
+    "lat": 52.52436828613281,
+    "lon": 13.410530090332031,
+    "countryCode": "DE",
+    "openAlexId": "I2800795503"
+  },
+  "University of Bern": {
+    "lat": 46.94809,
+    "lon": 7.44744,
+    "countryCode": "CH",
+    "openAlexId": "I118564535"
+  },
+  "Dalian Institute of Chemical Physics": {
+    "lat": 38.9122200012207,
+    "lon": 121.60221862792969,
+    "countryCode": "CN",
+    "openAlexId": "I180585399"
+  },
+  "Kyushu University": {
+    "lat": 33.6,
+    "lon": 130.41667,
+    "countryCode": "JP",
+    "openAlexId": "I135598925"
+  },
+  "Université Paris-Saclay": {
+    "lat": 48.68333,
+    "lon": 2.13333,
+    "countryCode": "FR",
+    "openAlexId": "I277688954"
+  },
+  "Stanford University": {
+    "lat": 37.42411,
+    "lon": -122.16608,
+    "countryCode": "US",
+    "openAlexId": "I97018004"
+  },
+  "Tel Aviv University": {
+    "lat": 32.08088,
+    "lon": 34.78057,
+    "countryCode": "IL",
+    "openAlexId": "I16391192"
+  },
+  "Aix-Marseille Université": {
+    "lat": 43.29695,
+    "lon": 5.38107,
+    "countryCode": "FR",
+    "openAlexId": "I21491767"
+  },
+  "Cardiff University": {
+    "lat": 51.48,
+    "lon": -3.18,
+    "countryCode": "GB",
+    "openAlexId": "I79510175"
+  },
+  "Ulsan National Institute of Science and Technology": {
+    "lat": 35.53722,
+    "lon": 129.31667,
+    "countryCode": "KR",
+    "openAlexId": "I48566637"
+  },
+  "Institute of Structure of Matter": {
+    "lat": 41.83974838256836,
+    "lon": 12.648756980895996,
+    "countryCode": "IT",
+    "openAlexId": "I4210114374"
+  },
+  "University of Michigan": {
+    "lat": 42.27756,
+    "lon": -83.74088,
+    "countryCode": "US",
+    "openAlexId": "I27837315"
+  },
+  "Molecular Sciences Institute": {
+    "lat": 37.87091827392578,
+    "lon": -122.26858520507812,
+    "countryCode": "US",
+    "openAlexId": "I44187974"
+  },
+  "Indian Association for the Cultivation of Science": {
+    "lat": 22.56263,
+    "lon": 88.36304,
+    "countryCode": "IN",
+    "openAlexId": "I165998391"
+  },
+  "Institute for Atomic and Molecular Physics": {
+    "lat": 52.37403,
+    "lon": 4.88969,
+    "countryCode": "NL",
+    "openAlexId": "I2803035111"
+  },
+  "Bayer (Germany)": {
+    "lat": 51.0303,
+    "lon": 6.98432,
+    "countryCode": "DE",
+    "openAlexId": "I67348948"
+  },
+  "CeNTech": {
+    "lat": 51.96916580200195,
+    "lon": 7.59250020980835,
+    "countryCode": "DE",
+    "openAlexId": "I4210099973"
+  },
+  "Helmholtz-Institute Münster": {
+    "lat": 51.96854019165039,
+    "lon": 7.601620197296143,
+    "countryCode": "DE",
+    "openAlexId": "I4210133623"
+  },
+  "Hochschule Bielefeld": {
+    "lat": 52.033329010009766,
+    "lon": 8.533329963684082,
+    "countryCode": "DE",
+    "openAlexId": "I203082224"
+  },
+  "BAU International University": {
+    "lat": 38.90003204345703,
+    "lon": -77.03460693359375,
+    "countryCode": "US",
+    "openAlexId": "I4210134030"
+  },
+  "Fahrenheit (Germany)": {
+    "lat": 48.13743,
+    "lon": 11.57549,
+    "countryCode": "DE",
+    "openAlexId": "I4210118720"
+  },
+  "Technische Universität Berlin": {
+    "lat": 52.52437,
+    "lon": 13.41053,
+    "countryCode": "DE",
+    "openAlexId": "I4577782"
+  },
+  "Institute of Inorganic Chemistry of the Slovak Academy of Sciences": {
+    "lat": 48.14815902709961,
+    "lon": 17.106740951538086,
+    "countryCode": "SK",
+    "openAlexId": "I4210111833"
+  },
+  "University of Münster": {
+    "lat": 51.96236,
+    "lon": 7.62571,
+    "countryCode": "DE",
+    "openAlexId": "I22465464"
+  },
+  "University of St Andrews": {
+    "lat": 56.33871,
+    "lon": -2.79902,
+    "countryCode": "GB",
+    "openAlexId": "I16835326"
+  },
+  "Leibniz Institute for Analytical Sciences - ISAS": {
+    "lat": 51.51493835449219,
+    "lon": 7.466000080108643,
+    "countryCode": "DE",
+    "openAlexId": "I4210121365"
+  },
+  "HUN-REN Research Centre for Natural Sciences": {
+    "lat": 47.498348236083984,
+    "lon": 19.040449142456055,
+    "countryCode": "HU",
+    "openAlexId": "I80251312"
+  },
+  "Radboud University Nijmegen": {
+    "lat": 51.8425,
+    "lon": 5.85278,
+    "countryCode": "NL",
+    "openAlexId": "I145872427"
+  },
+  "Instituto de Investigaciones Químicas": {
+    "lat": 37.38283157348633,
+    "lon": -5.973169803619385,
+    "countryCode": "ES",
+    "openAlexId": "I4210154396"
+  },
+  "Fraunhofer Institute for Translational Medicine and Pharmacology": {
+    "lat": 50.11552,
+    "lon": 8.68417,
+    "countryCode": "DE",
+    "openAlexId": "I4210107844"
+  },
+  "University of Twente": {
+    "lat": 52.21833,
+    "lon": 6.89583,
+    "countryCode": "NL",
+    "openAlexId": "I94624287"
+  },
+  "Gyeongsang National University": {
+    "lat": 35.20445,
+    "lon": 128.12408,
+    "countryCode": "KR",
+    "openAlexId": "I189442560"
+  },
+  "Imperial College London": {
+    "lat": 51.50853,
+    "lon": -0.12574,
+    "countryCode": "GB",
+    "openAlexId": "I47508984"
+  },
+  "Battery Park": {
+    "lat": 40.70835494995117,
+    "lon": -74.01068115234375,
+    "countryCode": "US",
+    "openAlexId": "I2800016580"
+  },
+  "ETH Zurich": {
+    "lat": 47.36667,
+    "lon": 8.55,
+    "countryCode": "CH",
+    "openAlexId": "I35440088"
+  },
+  "Analytisches Laboratorium": {
+    "lat": 54.16664505004883,
+    "lon": 9.698301315307617,
+    "countryCode": "DE",
+    "openAlexId": "I4210112927"
+  },
+  "University of Chinese Academy of Sciences": {
+    "lat": 39.9075,
+    "lon": 116.39723,
+    "countryCode": "CN",
+    "openAlexId": "I4210165038"
+  },
+  "University of Bath": {
+    "lat": 51.3751,
+    "lon": -2.36172,
+    "countryCode": "GB",
+    "openAlexId": "I51601045"
+  },
+  "Sichuan University": {
+    "lat": 30.66667,
+    "lon": 104.06667,
+    "countryCode": "CN",
+    "openAlexId": "I24185976"
+  },
+  "Université Fédérale de Toulouse Midi-Pyrénées": {
+    "lat": 43.60426,
+    "lon": 1.44367,
+    "countryCode": "FR",
+    "openAlexId": "I17866349"
+  },
+  "Massachusetts Institute of Technology": {
+    "lat": 42.3751,
+    "lon": -71.10561,
+    "countryCode": "US",
+    "openAlexId": "I63966007"
+  },
+  "Universidad Autónoma de Madrid": {
+    "lat": 40.4165,
+    "lon": -3.70256,
+    "countryCode": "ES",
+    "openAlexId": "I63634437"
+  },
+  "Westfalen-Kolleg": {
+    "lat": 51.72686004638672,
+    "lon": 8.743806838989258,
+    "countryCode": "DE",
+    "openAlexId": "I4210110467"
+  },
+  "Putzier Oberflächentechnik (Germany)": {
+    "lat": 51.10889434814453,
+    "lon": 7.000685214996338,
+    "countryCode": "DE",
+    "openAlexId": "I4210101184"
+  },
+  "University of Copenhagen": {
+    "lat": 55.67594,
+    "lon": 12.56553,
+    "countryCode": "DK",
+    "openAlexId": "I124055696"
+  },
+  "University Hospital Frankfurt": {
+    "lat": 50.11552047729492,
+    "lon": 8.68416976928711,
+    "countryCode": "DE",
+    "openAlexId": "I4210132578"
+  },
+  "Utrecht University": {
+    "lat": 52.09083,
+    "lon": 5.12222,
+    "countryCode": "NL",
+    "openAlexId": "I193662353"
+  },
+  "Shanghai University of Engineering Science": {
+    "lat": 31.222219467163086,
+    "lon": 121.45806121826172,
+    "countryCode": "CN",
+    "openAlexId": "I141962983"
+  },
+  "University of California System": {
+    "lat": 37.80437,
+    "lon": -122.2708,
+    "countryCode": "US",
+    "openAlexId": "I2803209242"
+  },
+  "University of Colorado Boulder": {
+    "lat": 40.014991760253906,
+    "lon": -105.27055358886719,
+    "countryCode": "US",
+    "openAlexId": "I188538660"
+  },
+  "National Center for Nanoscience and Technology": {
+    "lat": 39.98919677734375,
+    "lon": 116.3249740600586,
+    "countryCode": "CN",
+    "openAlexId": "I4210141483"
+  }
+}
